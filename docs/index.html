@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f3">
+  <meta name="description" content="从逛淘宝到模拟投放，用两个视角认识电商广告资源位。">
+  <title>看见广告 · AdLens</title>
+  <link rel="stylesheet" href="adlens.0767d99f6d36.css">
+  <script src="adlens.0602aebc2907.js" defer></script>
+  <link rel="preload" as="image" href="assets/cloud.jpg" fetchpriority="high">
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="course-dialog" aria-labelledby="course-title">
+    <div class="dialog-content">
+      <button class="icon-button dialog-close" data-action="close-course" aria-label="关闭课程说明"></button>
+      <div class="section-tag"><span class="status-dot"></span> 广告营销入门</div>
+      <h2 id="course-title">课程说明</h2>
+      <p>从购物、搜索、视频和直播中识别广告，再切换到广告主视角，试着选择素材和分配预算。</p>
+      <ol class="course-steps">
+        <li><strong>看见广告</strong><span>以消费者身份逛淘宝，发现广告资源位，翻卡阅读识别线索。</span></li>
+        <li><strong>模拟投放</strong><span id="course-budget"></span></li>
+      </ol>
+      <p class="muted">免登录，数据保存在当前浏览器。价格和曝光仅用于课堂推演。</p>
+      <button class="button button-dark" data-action="close-course">开始使用</button>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
